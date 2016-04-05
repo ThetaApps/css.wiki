@@ -1,7 +1,7 @@
-[Home]
+[**Home**](https://github.com/ThetaApps/css/wiki/)
 
-[Overview](https://github.com/ThetaApps/css/wiki/Overview)
+[**Overview**](https://github.com/ThetaApps/css/wiki/Overview)
 
-[Properties](https://github.com/ThetaApps/css/wiki/Properties)
+[**Properties**](https://github.com/ThetaApps/css/wiki/Properties)
 
-* [Cursor](https://github.com/ThetaApps/css/wiki/Cursor)
+- [Cursor](https://github.com/ThetaApps/css/wiki/Cursor)
